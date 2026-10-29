@@ -1,6 +1,6 @@
 # Catálogo de Notas Geradas para Praise Materials (v2 Consolidada)
 
-> Relatório gerado a partir de **2,558 materiais** anotados via esteira determinística canônica (v2) sobre os clusters de materiais duplicados no acervo Coldigom.
+> Relatório gerado a partir de **2,391 materiais** anotados via esteira determinística canônica (v2) sobre os clusters de materiais duplicados no acervo Coldigom.
 >
 > Todas as partes instrumentais duplicadas receberam anotações simétricas em algarismos romanos (`I`, `II`, `III`...), naipes vocais e faixas de ensaio foram normalizados canonicamente, variantes de conteúdo foram padronizadas e ruídos legados (algarismos arábicos soltos, versões genéricas e referências a harpa) foram totalmente eliminados.
 
@@ -10,39 +10,28 @@
 
 | # | Nota | Ocorrências | Louvores Distintos | Categoria Funcional | Exemplo Principal (Abrir no Coldigom) |
 |---|---|:---:|:---:|---|---|
-| 1 | **`II`** | 1,173 | 584 | Numeração Romana (Partes / Vozes) | [A Beleza da tua Santidade (MIDI tenor)](https://coldigom-web.pages.dev/praise/552e5f08-e731-4015-b86a-61c15b5499d2?materialId=b51dc4ea-ae4d-45bd-bbaa-9447238e8b8f#material-b51dc4ea-ae4d-45bd-bbaa-9447238e8b8f) |
-| 2 | **`I`** | 946 | 533 | Numeração Romana (Partes / Vozes) | [A Beleza da tua Santidade (MIDI tenor)](https://coldigom-web.pages.dev/praise/552e5f08-e731-4015-b86a-61c15b5499d2?materialId=ff5f4034-3048-4a8b-a188-c7662ae61b62#material-ff5f4034-3048-4a8b-a188-c7662ae61b62) |
-| 3 | **`III`** | 159 | 105 | Numeração Romana (Partes / Vozes) | [A Deus Demos Glória (Trompete em Si bemol)](https://coldigom-web.pages.dev/praise/604d1b73-4629-4d8a-9691-c97ebe6ee950?materialId=2a99694e-7f9c-4468-9ae6-3c605726624a#material-2a99694e-7f9c-4468-9ae6-3c605726624a) |
-| 4 | **`Geral`** | 101 | 69 | Naipes Vocais / Faixas de Áudio / Guias | [A palavra de poder (Áudio)](https://coldigom-web.pages.dev/praise/e2838021-98f9-40a1-ad78-2cbc4f028815?materialId=ff66c1a9-2dff-4a92-a304-675f920947e6#material-ff66c1a9-2dff-4a92-a304-675f920947e6) |
-| 5 | **`IV`** | 47 | 40 | Numeração Romana (Partes / Vozes) | [As tuas mãos dirigem meu destino (Áudio)](https://coldigom-web.pages.dev/praise/93661f67-7074-46d9-b2ba-94c67b754a9b?materialId=72cadc63-1e14-482c-9e3d-1cc9b2a5e133#material-72cadc63-1e14-482c-9e3d-1cc9b2a5e133) |
+| 1 | **`II`** | 1,136 | 569 | Numeração Romana (Partes / Vozes) | [A Beleza da tua Santidade (MIDI tenor)](https://coldigom-web.pages.dev/praise/552e5f08-e731-4015-b86a-61c15b5499d2?materialId=b51dc4ea-ae4d-45bd-bbaa-9447238e8b8f#material-b51dc4ea-ae4d-45bd-bbaa-9447238e8b8f) |
+| 2 | **`I`** | 919 | 522 | Numeração Romana (Partes / Vozes) | [A Beleza da tua Santidade (MIDI tenor)](https://coldigom-web.pages.dev/praise/552e5f08-e731-4015-b86a-61c15b5499d2?materialId=ff5f4034-3048-4a8b-a188-c7662ae61b62#material-ff5f4034-3048-4a8b-a188-c7662ae61b62) |
+| 3 | **`III`** | 143 | 94 | Numeração Romana (Partes / Vozes) | [A Deus Demos Glória (Trompete em Si bemol)](https://coldigom-web.pages.dev/praise/604d1b73-4629-4d8a-9691-c97ebe6ee950?materialId=2a99694e-7f9c-4468-9ae6-3c605726624a#material-2a99694e-7f9c-4468-9ae6-3c605726624a) |
+| 4 | **`Geral`** | 97 | 65 | Naipes Vocais / Faixas de Áudio / Guias | [A palavra de poder (Áudio)](https://coldigom-web.pages.dev/praise/e2838021-98f9-40a1-ad78-2cbc4f028815?materialId=ff66c1a9-2dff-4a92-a304-675f920947e6#material-ff66c1a9-2dff-4a92-a304-675f920947e6) |
+| 5 | **`IV`** | 33 | 27 | Numeração Romana (Partes / Vozes) | [Eu Não Sei Qual Será Meu Louvor (Voz soprano)](https://coldigom-web.pages.dev/praise/18ae0ad8-f20f-4087-be3b-237dccffb8d9?materialId=d6b9fc8b-b9ba-462e-ab16-067324ebf217#material-d6b9fc8b-b9ba-462e-ab16-067324ebf217) |
 | 6 | **`Ensaio`** | 27 | 27 | Naipes Vocais / Faixas de Áudio / Guias | [A palavra de poder (Áudio)](https://coldigom-web.pages.dev/praise/e2838021-98f9-40a1-ad78-2cbc4f028815?materialId=0c431741-9df9-498d-b7d0-efc74ba1ef1c#material-0c431741-9df9-498d-b7d0-efc74ba1ef1c) |
 | 7 | **`I e II`** | 16 | 13 | Partes Combinadas / Dobras | [Jesus irá voltar (Voz contralto)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=59d8f39d-4e09-4a51-a01e-ce656dfda1d6#material-59d8f39d-4e09-4a51-a01e-ce656dfda1d6) |
-| 8 | **`V`** | 13 | 13 | Numeração Romana (Partes / Vozes) | [As tuas mãos dirigem meu destino (Áudio)](https://coldigom-web.pages.dev/praise/93661f67-7074-46d9-b2ba-94c67b754a9b?materialId=6fea1f08-2a35-4005-818f-730e860891bc#material-6fea1f08-2a35-4005-818f-730e860891bc) |
-| 9 | **`Soprano`** | 12 | 11 | Naipes Vocais / Faixas de Áudio / Guias | [Pelas Maravilhas (Áudio)](https://coldigom-web.pages.dev/praise/99aa7749-e96b-40e9-927f-b6b03d13e574?materialId=5dde957f-7fa4-4c59-9e70-92f46769bfb4#material-5dde957f-7fa4-4c59-9e70-92f46769bfb4) |
-| 10 | **`Baixo`** | 11 | 11 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=13651c5d-ae45-4e64-9f97-878c98a7ffac#material-13651c5d-ae45-4e64-9f97-878c98a7ffac) |
-| 11 | **`Contralto`** | 11 | 11 | Naipes Vocais / Faixas de Áudio / Guias | [Deixou o Esplendor de Sua Glória (Áudio)](https://coldigom-web.pages.dev/praise/b4963ee1-d2e1-473a-bf05-bd274c7f1027?materialId=a1d57ceb-50f9-4bf4-8ec3-80bab6855a8c#material-a1d57ceb-50f9-4bf4-8ec3-80bab6855a8c) |
-| 12 | **`Tenor`** | 9 | 9 | Naipes Vocais / Faixas de Áudio / Guias | [Deixou o Esplendor de Sua Glória (Áudio)](https://coldigom-web.pages.dev/praise/b4963ee1-d2e1-473a-bf05-bd274c7f1027?materialId=23051090-4d83-41f9-93ea-9db2d11f1f43#material-23051090-4d83-41f9-93ea-9db2d11f1f43) |
-| 13 | **`II e III`** | 7 | 7 | Partes Combinadas / Dobras | [Coroai-o Rei (Trompete)](https://coldigom-web.pages.dev/praise/1ee5793f-ce8e-4951-b2f0-74ccdd805d70?materialId=bab8c01a-49d0-486d-849f-3527d2809cb9#material-bab8c01a-49d0-486d-849f-3527d2809cb9) |
-| 14 | **`VI`** | 6 | 6 | Numeração Romana (Partes / Vozes) | [Estende tua mão (Áudio)](https://coldigom-web.pages.dev/praise/59d84bec-c850-4477-8ae0-22f6cdea07fe?materialId=a372201b-acca-422c-93b7-c548b6339edb#material-a372201b-acca-422c-93b7-c548b6339edb) |
-| 15 | **`Solo`** | 5 | 5 | Naipes Vocais / Faixas de Áudio / Guias | [Seu nome é Jesus (Áudio)](https://coldigom-web.pages.dev/praise/c7dd6460-afd2-4463-8087-5c43cd987b34?materialId=79bf9a9e-77b1-4edf-b6f9-488b9bbf2416#material-79bf9a9e-77b1-4edf-b6f9-488b9bbf2416) |
-| 16 | **`Guia Vocal`** | 3 | 3 | Naipes Vocais / Faixas de Áudio / Guias | [Ó Vem Derramar (Áudio)](https://coldigom-web.pages.dev/praise/e00d2b34-ca3b-42d1-911b-83543f62a64d?materialId=63c5c300-f62e-4998-bc1b-c655feff58c9#material-63c5c300-f62e-4998-bc1b-c655feff58c9) |
-| 17 | **`Soprano I`** | 2 | 2 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=bc0c2100-a9a9-48e5-9505-b5e8df1c72da#material-bc0c2100-a9a9-48e5-9505-b5e8df1c72da) |
-| 18 | **`Soprano II`** | 2 | 2 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=0777c690-7abb-45bf-a662-3b26ad8dd29d#material-0777c690-7abb-45bf-a662-3b26ad8dd29d) |
-| 19 | **`Tenor I`** | 2 | 2 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=e984edc3-95a4-4bf2-bfaa-d9fba98f05ea#material-e984edc3-95a4-4bf2-bfaa-d9fba98f05ea) |
-| 20 | **`Tenor II`** | 2 | 2 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=bccafd4a-6a67-459a-945c-c2a4278c236e#material-bccafd4a-6a67-459a-945c-c2a4278c236e) |
-| 21 | **`Contralto I`** | 1 | 1 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=19cd9733-d586-48a4-a840-8190811e81d6#material-19cd9733-d586-48a4-a840-8190811e81d6) |
-| 22 | **`Contralto II`** | 1 | 1 | Naipes Vocais / Faixas de Áudio / Guias | [Jesus irá voltar (Áudio)](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=80500768-3eae-4e7f-8b73-627566ad5c21#material-80500768-3eae-4e7f-8b73-627566ad5c21) |
-| 23 | **`Simplificada`** | 1 | 1 | Funcional / Pedagógico / Praticidade | [Vem a mim, se cansado e ferido estás (Cifra)](https://coldigom-web.pages.dev/praise/b951d8e4-11ad-4b82-87aa-a746c93e5da0?materialId=60d88634-078c-419c-8cc4-0c2c010db1c3#material-60d88634-078c-419c-8cc4-0c2c010db1c3) |
-| 24 | **`VII`** | 1 | 1 | Numeração Romana (Partes / Vozes) | [O dia da vitória (Coro)](https://coldigom-web.pages.dev/praise/b4d70d09-4121-459c-a887-47725087362a?materialId=42b6b8c7-8832-4d8e-9d7c-3f2ebe67d29c#material-42b6b8c7-8832-4d8e-9d7c-3f2ebe67d29c) |
+| 8 | **`II e III`** | 7 | 7 | Partes Combinadas / Dobras | [Coroai-o Rei (Trompete)](https://coldigom-web.pages.dev/praise/1ee5793f-ce8e-4951-b2f0-74ccdd805d70?materialId=bab8c01a-49d0-486d-849f-3527d2809cb9#material-bab8c01a-49d0-486d-849f-3527d2809cb9) |
+| 9 | **`Solo`** | 5 | 5 | Naipes Vocais / Faixas de Áudio / Guias | [Seu nome é Jesus (Áudio)](https://coldigom-web.pages.dev/praise/c7dd6460-afd2-4463-8087-5c43cd987b34?materialId=79bf9a9e-77b1-4edf-b6f9-488b9bbf2416#material-79bf9a9e-77b1-4edf-b6f9-488b9bbf2416) |
+| 10 | **`Guia Vocal`** | 3 | 3 | Naipes Vocais / Faixas de Áudio / Guias | [Ó Vem Derramar (Áudio)](https://coldigom-web.pages.dev/praise/e00d2b34-ca3b-42d1-911b-83543f62a64d?materialId=63c5c300-f62e-4998-bc1b-c655feff58c9#material-63c5c300-f62e-4998-bc1b-c655feff58c9) |
+| 11 | **`V`** | 3 | 3 | Numeração Romana (Partes / Vozes) | [Minha Porção (Áudio)](https://coldigom-web.pages.dev/praise/7a60f97d-9a75-4981-a854-b132efa161c5?materialId=986252b5-4843-405b-855c-1067359d65a4#material-986252b5-4843-405b-855c-1067359d65a4) |
+| 12 | **`Simplificada`** | 1 | 1 | Funcional / Pedagógico / Praticidade | [Vem a mim, se cansado e ferido estás (Cifra)](https://coldigom-web.pages.dev/praise/b951d8e4-11ad-4b82-87aa-a746c93e5da0?materialId=60d88634-078c-419c-8cc4-0c2c010db1c3#material-60d88634-078c-419c-8cc4-0c2c010db1c3) |
+| 13 | **`VI`** | 1 | 1 | Numeração Romana (Partes / Vozes) | [Tudo o que Precisamos (Áudio)](https://coldigom-web.pages.dev/praise/5d19c789-30f1-490a-abe8-fbd9b4a6ed54?materialId=8a844f6a-c388-4d2e-a35f-5d6e5a2076e8#material-8a844f6a-c388-4d2e-a35f-5d6e5a2076e8) |
 
 ---
 
-## 🔍 Detalhamento das 24 Notas Únicas com Exemplos Diretos
+## 🔍 Detalhamento das 13 Notas Únicas com Exemplos Diretos
 
 ### 1. Nota: `II`
 - **Categoria:** Numeração Romana (Partes / Vozes)
-- **Total de materiais anotados:** 1,173
-- **Louvores impactados:** 584
+- **Total de materiais anotados:** 1,136
+- **Louvores impactados:** 569
 
 #### 🎯 Exemplo em Destaque:
 - **Louvor:** **A Beleza da tua Santidade** (#622)
@@ -63,8 +52,8 @@
 
 ### 2. Nota: `I`
 - **Categoria:** Numeração Romana (Partes / Vozes)
-- **Total de materiais anotados:** 946
-- **Louvores impactados:** 533
+- **Total de materiais anotados:** 919
+- **Louvores impactados:** 522
 
 #### 🎯 Exemplo em Destaque:
 - **Louvor:** **A Beleza da tua Santidade** (#622)
@@ -85,8 +74,8 @@
 
 ### 3. Nota: `III`
 - **Categoria:** Numeração Romana (Partes / Vozes)
-- **Total de materiais anotados:** 159
-- **Louvores impactados:** 105
+- **Total de materiais anotados:** 143
+- **Louvores impactados:** 94
 
 #### 🎯 Exemplo em Destaque:
 - **Louvor:** **A Deus Demos Glória** (#614)
@@ -100,15 +89,15 @@
 
 **Outros exemplos com `III`:**
 - [As tuas mãos dirigem meu destino — Coro (coro.pdf)](https://coldigom-web.pages.dev/praise/93661f67-7074-46d9-b2ba-94c67b754a9b?materialId=5fe967df-05ff-48e2-9c11-2820ae20225e#material-5fe967df-05ff-48e2-9c11-2820ae20225e)
-- [As tuas mãos dirigem meu destino — Áudio (As tuas mãos dirigem meu destino - Contralto.mp3)](https://coldigom-web.pages.dev/praise/93661f67-7074-46d9-b2ba-94c67b754a9b?materialId=6757e03c-66f5-40a4-9890-79d42a0a238b#material-6757e03c-66f5-40a4-9890-79d42a0a238b)
 - [Bendito seja o Cordeiro — Coro (Bendito seja o Cordeiro - Vozes.pdf)](https://coldigom-web.pages.dev/praise/1a1d8b30-e103-4b57-921c-3b695c08b3c4?materialId=7e4e7bc0-4e80-4452-b7cd-0a903be1219d#material-7e4e7bc0-4e80-4452-b7cd-0a903be1219d)
+- [Bendito seja o Cordeiro — Voz tenor (VOZ - Bendito seja o Cordeiro - Tenor.mp3)](https://coldigom-web.pages.dev/praise/1a1d8b30-e103-4b57-921c-3b695c08b3c4?materialId=17d31c71-d779-47f0-9cc6-dc95b6aa3665#material-17d31c71-d779-47f0-9cc6-dc95b6aa3665)
 
 ---
 
 ### 4. Nota: `Geral`
 - **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 101
-- **Louvores impactados:** 69
+- **Total de materiais anotados:** 97
+- **Louvores impactados:** 65
 
 #### 🎯 Exemplo em Destaque:
 - **Louvor:** **A palavra de poder** (#065)
@@ -129,23 +118,23 @@
 
 ### 5. Nota: `IV`
 - **Categoria:** Numeração Romana (Partes / Vozes)
-- **Total de materiais anotados:** 47
-- **Louvores impactados:** 40
+- **Total de materiais anotados:** 33
+- **Louvores impactados:** 27
 
 #### 🎯 Exemplo em Destaque:
-- **Louvor:** **As tuas mãos dirigem meu destino** (#701)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `72cadc63-1e14-482c-9e3d-1cc9b2a5e133`
-- **Praise ID:** `93661f67-7074-46d9-b2ba-94c67b754a9b`
-- **Arquivo Original:** `As tuas mãos dirigem meu destino - Soprano.mp3`
-- **Caminho no Acervo:** `GLTM/As tuas mãos dirigem meu destino/As tuas mãos dirigem meu destino - Soprano.mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/93661f67-7074-46d9-b2ba-94c67b754a9b?materialId=72cadc63-1e14-482c-9e3d-1cc9b2a5e133#material-72cadc63-1e14-482c-9e3d-1cc9b2a5e133)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/93661f67-7074-46d9-b2ba-94c67b754a9b)
+- **Louvor:** **Eu Não Sei Qual Será Meu Louvor** (#674)
+- **Material Kind:** `Voz soprano` | **Tipo:** `MP3`
+- **Material ID:** `d6b9fc8b-b9ba-462e-ab16-067324ebf217`
+- **Praise ID:** `18ae0ad8-f20f-4087-be3b-237dccffb8d9`
+- **Arquivo Original:** `VOZ - Eu não Sei qual será meu louvor - Soprano 2.mp3`
+- **Caminho no Acervo:** `GLTM/Eu não sei qual será meu louvor/VOZ - Eu não Sei qual será meu louvor - Soprano 2.mp3`
+- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/18ae0ad8-f20f-4087-be3b-237dccffb8d9?materialId=d6b9fc8b-b9ba-462e-ab16-067324ebf217#material-d6b9fc8b-b9ba-462e-ab16-067324ebf217)
+- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/18ae0ad8-f20f-4087-be3b-237dccffb8d9)
 
 **Outros exemplos com `IV`:**
-- [Estende tua mão — Áudio (Estende Tua Mâo - CONTRALTO.mp3)](https://coldigom-web.pages.dev/praise/59d84bec-c850-4477-8ae0-22f6cdea07fe?materialId=a0d35f15-a50e-47c0-979c-661079d08517#material-a0d35f15-a50e-47c0-979c-661079d08517)
-- [Eu Não Sei Qual Será Meu Louvor — Voz soprano (VOZ - Eu não Sei qual será meu louvor - Soprano 2.mp3)](https://coldigom-web.pages.dev/praise/18ae0ad8-f20f-4087-be3b-237dccffb8d9?materialId=d6b9fc8b-b9ba-462e-ab16-067324ebf217#material-d6b9fc8b-b9ba-462e-ab16-067324ebf217)
 - [É lindo, é lindo, sim — Áudio (É lindo, é lindo sim.mp3)](https://coldigom-web.pages.dev/praise/b97c0d2a-5795-45d9-9632-ef00f8810755?materialId=e68d2592-cbbc-4d99-94b1-7c7c2a6aecbd#material-e68d2592-cbbc-4d99-94b1-7c7c2a6aecbd)
+- [Maravilhosa Graça — Coro (Maravilhosa graça (Db) -  Vozes.pdf)](https://coldigom-web.pages.dev/praise/5f3fe214-8451-4a5a-8944-34e7dfe3addc?materialId=dee207d5-bb8e-4178-8df0-c412531446b5#material-dee207d5-bb8e-4178-8df0-c412531446b5)
+- [Minha Porção — Coro (Minha porção - Vozes.pdf)](https://coldigom-web.pages.dev/praise/7a60f97d-9a75-4981-a854-b132efa161c5?materialId=c4864cc0-7498-45ed-8941-4ae0902d4059#material-c4864cc0-7498-45ed-8941-4ae0902d4059)
 
 ---
 
@@ -193,117 +182,7 @@
 
 ---
 
-### 8. Nota: `V`
-- **Categoria:** Numeração Romana (Partes / Vozes)
-- **Total de materiais anotados:** 13
-- **Louvores impactados:** 13
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **As tuas mãos dirigem meu destino** (#701)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `6fea1f08-2a35-4005-818f-730e860891bc`
-- **Praise ID:** `93661f67-7074-46d9-b2ba-94c67b754a9b`
-- **Arquivo Original:** `As tuas mãos dirigem meu destino - Tenor.mp3`
-- **Caminho no Acervo:** `GLTM/As tuas mãos dirigem meu destino/As tuas mãos dirigem meu destino - Tenor.mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/93661f67-7074-46d9-b2ba-94c67b754a9b?materialId=6fea1f08-2a35-4005-818f-730e860891bc#material-6fea1f08-2a35-4005-818f-730e860891bc)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/93661f67-7074-46d9-b2ba-94c67b754a9b)
-
-**Outros exemplos com `V`:**
-- [Estende tua mão — Áudio (Estende Tua Mâo - SOPRANO.mp3)](https://coldigom-web.pages.dev/praise/59d84bec-c850-4477-8ae0-22f6cdea07fe?materialId=30afeffe-077e-4377-b1be-cb70f4b587ab#material-30afeffe-077e-4377-b1be-cb70f4b587ab)
-- [Jesus Está as Portas — Áudio (Jesus está às portas-Soprano.mp3)](https://coldigom-web.pages.dev/praise/58bac5be-7cc8-4a2d-a17d-366c163ab721?materialId=1b127845-5871-4857-bb17-c75fbab0c79f#material-1b127845-5871-4857-bb17-c75fbab0c79f)
-- [Minha Porção — Áudio (ÁUDIO - Minha porção - V2.mp3)](https://coldigom-web.pages.dev/praise/7a60f97d-9a75-4981-a854-b132efa161c5?materialId=986252b5-4843-405b-855c-1067359d65a4#material-986252b5-4843-405b-855c-1067359d65a4)
-
----
-
-### 9. Nota: `Soprano`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 12
-- **Louvores impactados:** 11
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Pelas Maravilhas** (#033)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `5dde957f-7fa4-4c59-9e70-92f46769bfb4`
-- **Praise ID:** `99aa7749-e96b-40e9-927f-b6b03d13e574`
-- **Arquivo Original:** `Pelas Maravilhas - SOPRANO.mp3`
-- **Caminho no Acervo:** `GLTM/Pelas Maravilhas/Pelas Maravilhas - SOPRANO.mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/99aa7749-e96b-40e9-927f-b6b03d13e574?materialId=5dde957f-7fa4-4c59-9e70-92f46769bfb4#material-5dde957f-7fa4-4c59-9e70-92f46769bfb4)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/99aa7749-e96b-40e9-927f-b6b03d13e574)
-
-**Outros exemplos com `Soprano`:**
-- [Torre Forte — Áudio (N{h׾Jkjz)](https://coldigom-web.pages.dev/praise/34a2f0c8-8497-436d-9ff6-0f94bc10e347?materialId=5fee4bfe-4b7e-4537-a34e-8c315916752d#material-5fee4bfe-4b7e-4537-a34e-8c315916752d)
-- [Varão de Guerra é o Senhor — Áudio (Varão de Guerra é o Senhor - Sopranos.mp3)](https://coldigom-web.pages.dev/praise/bf32dda5-e376-45a4-9909-3cf7023c286e?materialId=22b7056d-a1fd-4910-baee-2d01ea827d04#material-22b7056d-a1fd-4910-baee-2d01ea827d04)
-- [Aquilo que fui não sou mais — Áudio (SOPRANO- Aquilo que fui não sou mais.mp3)](https://coldigom-web.pages.dev/praise/2910ffd8-68c5-4fc1-bf56-dac3eff79904?materialId=8a89259d-91f1-49a4-b0fb-a8138e1c3733#material-8a89259d-91f1-49a4-b0fb-a8138e1c3733)
-
----
-
-### 10. Nota: `Baixo`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 11
-- **Louvores impactados:** 11
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `13651c5d-ae45-4e64-9f97-878c98a7ffac`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Baixo [28 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Baixo [28 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=13651c5d-ae45-4e64-9f97-878c98a7ffac#material-13651c5d-ae45-4e64-9f97-878c98a7ffac)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
-
-**Outros exemplos com `Baixo`:**
-- [Pelas Maravilhas — Áudio (Pelas Maravilhas -Baixo.mp3)](https://coldigom-web.pages.dev/praise/99aa7749-e96b-40e9-927f-b6b03d13e574?materialId=2b9aafe9-80b9-446a-b252-acd9585809b1#material-2b9aafe9-80b9-446a-b252-acd9585809b1)
-- [Torre Forte — Áudio (Torre_Forte-Baixo.mp3)](https://coldigom-web.pages.dev/praise/34a2f0c8-8497-436d-9ff6-0f94bc10e347?materialId=fd45db9a-bb3d-4ef6-b79b-33b7084c00df#material-fd45db9a-bb3d-4ef6-b79b-33b7084c00df)
-- [Varão de Guerra é o Senhor — Áudio (Varão de Guerra é o Senhor - Baixos.mp3)](https://coldigom-web.pages.dev/praise/bf32dda5-e376-45a4-9909-3cf7023c286e?materialId=e3b0fb3f-838a-48d5-806f-8721f006e8a3#material-e3b0fb3f-838a-48d5-806f-8721f006e8a3)
-
----
-
-### 11. Nota: `Contralto`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 11
-- **Louvores impactados:** 11
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Deixou o Esplendor de Sua Glória** (#217)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `a1d57ceb-50f9-4bf4-8ec3-80bab6855a8c`
-- **Praise ID:** `b4963ee1-d2e1-473a-bf05-bd274c7f1027`
-- **Arquivo Original:** `ÁUDIO - Deixou O Esplendor De Sua Glória - Contralto.mp3`
-- **Caminho no Acervo:** `GLTM/Deixou o esplendor de sua glória/ÁUDIO - Deixou O Esplendor De Sua Glória - Contralto.mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/b4963ee1-d2e1-473a-bf05-bd274c7f1027?materialId=a1d57ceb-50f9-4bf4-8ec3-80bab6855a8c#material-a1d57ceb-50f9-4bf4-8ec3-80bab6855a8c)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/b4963ee1-d2e1-473a-bf05-bd274c7f1027)
-
-**Outros exemplos com `Contralto`:**
-- [Pelas Maravilhas — Áudio (Pelas Maravilhas - CONTRALTO.mp3)](https://coldigom-web.pages.dev/praise/99aa7749-e96b-40e9-927f-b6b03d13e574?materialId=c94211a3-0722-486d-956c-7234ae2113ff#material-c94211a3-0722-486d-956c-7234ae2113ff)
-- [Torre Forte — Áudio (Torre_Forte-Contralto.mp3)](https://coldigom-web.pages.dev/praise/34a2f0c8-8497-436d-9ff6-0f94bc10e347?materialId=128a61ef-50cb-44c1-9556-9dca00752552#material-128a61ef-50cb-44c1-9556-9dca00752552)
-- [Varão de Guerra é o Senhor — Áudio (Varão de Guerra é o Senhor - Contraltos.mp3)](https://coldigom-web.pages.dev/praise/bf32dda5-e376-45a4-9909-3cf7023c286e?materialId=551afa3f-5b84-49ee-9e62-847ea85fff36#material-551afa3f-5b84-49ee-9e62-847ea85fff36)
-
----
-
-### 12. Nota: `Tenor`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 9
-- **Louvores impactados:** 9
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Deixou o Esplendor de Sua Glória** (#217)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `23051090-4d83-41f9-93ea-9db2d11f1f43`
-- **Praise ID:** `b4963ee1-d2e1-473a-bf05-bd274c7f1027`
-- **Arquivo Original:** `ÁUDIO - Deixou O Esplendor De Sua Glória - Tenor.mp3`
-- **Caminho no Acervo:** `GLTM/Deixou o esplendor de sua glória/ÁUDIO - Deixou O Esplendor De Sua Glória - Tenor.mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/b4963ee1-d2e1-473a-bf05-bd274c7f1027?materialId=23051090-4d83-41f9-93ea-9db2d11f1f43#material-23051090-4d83-41f9-93ea-9db2d11f1f43)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/b4963ee1-d2e1-473a-bf05-bd274c7f1027)
-
-**Outros exemplos com `Tenor`:**
-- [Torre Forte — Áudio (Torre_Forte-Tenor.mp3)](https://coldigom-web.pages.dev/praise/34a2f0c8-8497-436d-9ff6-0f94bc10e347?materialId=ecd55f5e-b21d-4d2f-a1ab-c4eeac38e69a#material-ecd55f5e-b21d-4d2f-a1ab-c4eeac38e69a)
-- [Varão de Guerra é o Senhor — Áudio (Varão de Guerra é o Senhor - Tenores.mp3)](https://coldigom-web.pages.dev/praise/bf32dda5-e376-45a4-9909-3cf7023c286e?materialId=a4b4642f-be34-4fa0-ae90-a396c7310edf#material-a4b4642f-be34-4fa0-ae90-a396c7310edf)
-- [Aquilo que fui não sou mais — Áudio (TENOR- Aquilo que fui não sou mais.mp3)](https://coldigom-web.pages.dev/praise/2910ffd8-68c5-4fc1-bf56-dac3eff79904?materialId=a26eb443-7a58-4de4-9e64-5aab0b912147#material-a26eb443-7a58-4de4-9e64-5aab0b912147)
-
----
-
-### 13. Nota: `II e III`
+### 8. Nota: `II e III`
 - **Categoria:** Partes Combinadas / Dobras
 - **Total de materiais anotados:** 7
 - **Louvores impactados:** 7
@@ -325,29 +204,7 @@
 
 ---
 
-### 14. Nota: `VI`
-- **Categoria:** Numeração Romana (Partes / Vozes)
-- **Total de materiais anotados:** 6
-- **Louvores impactados:** 6
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Estende tua mão** (#289)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `a372201b-acca-422c-93b7-c548b6339edb`
-- **Praise ID:** `59d84bec-c850-4477-8ae0-22f6cdea07fe`
-- **Arquivo Original:** `Estende Tua Mâo - TENOR.mp3`
-- **Caminho no Acervo:** `GLTM/Estende Tua mão/Estende Tua Mâo - TENOR.mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/59d84bec-c850-4477-8ae0-22f6cdea07fe?materialId=a372201b-acca-422c-93b7-c548b6339edb#material-a372201b-acca-422c-93b7-c548b6339edb)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/59d84bec-c850-4477-8ae0-22f6cdea07fe)
-
-**Outros exemplos com `VI`:**
-- [Jesus Está as Portas — Áudio (Jesus está às portas-Tenor.mp3)](https://coldigom-web.pages.dev/praise/58bac5be-7cc8-4a2d-a17d-366c163ab721?materialId=bce97da3-758e-4246-8b82-f2db9cc78c72#material-bce97da3-758e-4246-8b82-f2db9cc78c72)
-- [Tudo o que Precisamos — Áudio (Tudo o que precisamos.mp3)](https://coldigom-web.pages.dev/praise/5d19c789-30f1-490a-abe8-fbd9b4a6ed54?materialId=8a844f6a-c388-4d2e-a35f-5d6e5a2076e8#material-8a844f6a-c388-4d2e-a35f-5d6e5a2076e8)
-- [Confia e ora - Coro Misto — Coro (VOZ - Confia e Ora - Tenor.mp3)](https://coldigom-web.pages.dev/praise/0cebb7ef-496b-41f3-80fb-b61640a125f6?materialId=501124a0-80ff-462a-9d56-1a72d379f6b7#material-501124a0-80ff-462a-9d56-1a72d379f6b7)
-
----
-
-### 15. Nota: `Solo`
+### 9. Nota: `Solo`
 - **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
 - **Total de materiais anotados:** 5
 - **Louvores impactados:** 5
@@ -369,7 +226,7 @@
 
 ---
 
-### 16. Nota: `Guia Vocal`
+### 10. Nota: `Guia Vocal`
 - **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
 - **Total de materiais anotados:** 3
 - **Louvores impactados:** 3
@@ -390,121 +247,28 @@
 
 ---
 
-### 17. Nota: `Soprano I`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 2
-- **Louvores impactados:** 2
+### 11. Nota: `V`
+- **Categoria:** Numeração Romana (Partes / Vozes)
+- **Total de materiais anotados:** 3
+- **Louvores impactados:** 3
 
 #### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
+- **Louvor:** **Minha Porção** (#473)
 - **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `bc0c2100-a9a9-48e5-9505-b5e8df1c72da`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Soprano I [28 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Soprano I [28 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=bc0c2100-a9a9-48e5-9505-b5e8df1c72da#material-bc0c2100-a9a9-48e5-9505-b5e8df1c72da)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
+- **Material ID:** `986252b5-4843-405b-855c-1067359d65a4`
+- **Praise ID:** `7a60f97d-9a75-4981-a854-b132efa161c5`
+- **Arquivo Original:** `ÁUDIO - Minha porção - V2.mp3`
+- **Caminho no Acervo:** `GLTM/Minha porção/ÁUDIO - Minha porção - V2.mp3`
+- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/7a60f97d-9a75-4981-a854-b132efa161c5?materialId=986252b5-4843-405b-855c-1067359d65a4#material-986252b5-4843-405b-855c-1067359d65a4)
+- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/7a60f97d-9a75-4981-a854-b132efa161c5)
 
-**Outros exemplos com `Soprano I`:**
-- [Seu Nome é Jesus — Áudio (Seu Nome é Jesus - Soprano 1.mp3)](https://coldigom-web.pages.dev/praise/3f90da46-721a-49f7-af86-58fc6894eb83?materialId=2d8d3278-bb92-4714-be27-981be97094dd#material-2d8d3278-bb92-4714-be27-981be97094dd)
+**Outros exemplos com `V`:**
+- [O Meu Viver é Cristo — Áudio (ÁUDIO - O meu viver é Cristo - V2.mp3)](https://coldigom-web.pages.dev/praise/befde552-d902-4932-b649-c679ea69e7ce?materialId=891af7f0-03bf-4124-b7d7-2046521ff5b3#material-891af7f0-03bf-4124-b7d7-2046521ff5b3)
+- [Cristo Me Dará — MIDI geral ()](https://coldigom-web.pages.dev/praise/61623189-b2d4-4eed-9e7b-85b4ba66ea4d?materialId=78d75827-0b14-4cbe-af9d-aba175cbc129#material-78d75827-0b14-4cbe-af9d-aba175cbc129)
 
 ---
 
-### 18. Nota: `Soprano II`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 2
-- **Louvores impactados:** 2
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `0777c690-7abb-45bf-a662-3b26ad8dd29d`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Soprano II [28 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Soprano II [28 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=0777c690-7abb-45bf-a662-3b26ad8dd29d#material-0777c690-7abb-45bf-a662-3b26ad8dd29d)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
-
-**Outros exemplos com `Soprano II`:**
-- [Seu Nome é Jesus — Áudio (Seu Nome é Jesus - Soprano 2.mp3)](https://coldigom-web.pages.dev/praise/3f90da46-721a-49f7-af86-58fc6894eb83?materialId=5f79d45d-ac33-4626-89de-330f47263616#material-5f79d45d-ac33-4626-89de-330f47263616)
-
----
-
-### 19. Nota: `Tenor I`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 2
-- **Louvores impactados:** 2
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `e984edc3-95a4-4bf2-bfaa-d9fba98f05ea`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Tenor I [24 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Tenor I [24 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=e984edc3-95a4-4bf2-bfaa-d9fba98f05ea#material-e984edc3-95a4-4bf2-bfaa-d9fba98f05ea)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
-
-**Outros exemplos com `Tenor I`:**
-- [Seu Nome é Jesus — Áudio (Seu Nome é Jesus - Tenor 1.mp3)](https://coldigom-web.pages.dev/praise/3f90da46-721a-49f7-af86-58fc6894eb83?materialId=cc1d11ef-ef91-4f9e-8174-b41876bc6f9b#material-cc1d11ef-ef91-4f9e-8174-b41876bc6f9b)
-
----
-
-### 20. Nota: `Tenor II`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 2
-- **Louvores impactados:** 2
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `bccafd4a-6a67-459a-945c-c2a4278c236e`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Tenor II [24 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Tenor II [24 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=bccafd4a-6a67-459a-945c-c2a4278c236e#material-bccafd4a-6a67-459a-945c-c2a4278c236e)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
-
-**Outros exemplos com `Tenor II`:**
-- [Seu Nome é Jesus — Áudio (Seu Nome é Jesus - Tenor 2.mp3)](https://coldigom-web.pages.dev/praise/3f90da46-721a-49f7-af86-58fc6894eb83?materialId=4efb9685-3da8-41a7-ac83-4f98e4e8ff24#material-4efb9685-3da8-41a7-ac83-4f98e4e8ff24)
-
----
-
-### 21. Nota: `Contralto I`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 1
-- **Louvores impactados:** 1
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `19cd9733-d586-48a4-a840-8190811e81d6`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Contralto I [28 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Contralto I [28 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=19cd9733-d586-48a4-a840-8190811e81d6#material-19cd9733-d586-48a4-a840-8190811e81d6)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
-
----
-
-### 22. Nota: `Contralto II`
-- **Categoria:** Naipes Vocais / Faixas de Áudio / Guias
-- **Total de materiais anotados:** 1
-- **Louvores impactados:** 1
-
-#### 🎯 Exemplo em Destaque:
-- **Louvor:** **Jesus irá voltar** (#066)
-- **Material Kind:** `Áudio` | **Tipo:** `MP3`
-- **Material ID:** `80500768-3eae-4e7f-8b73-627566ad5c21`
-- **Praise ID:** `c01e9d65-0b89-4343-9df4-fb3f2833ea1d`
-- **Arquivo Original:** `Jesus irá voltar! - Contralto II [28 03 2024].mp3`
-- **Caminho no Acervo:** `GLTM/Jesus irá voltar/KIT ENSAIO/Jesus irá voltar! - Contralto II [28 03 2024].mp3`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/c01e9d65-0b89-4343-9df4-fb3f2833ea1d?materialId=80500768-3eae-4e7f-8b73-627566ad5c21#material-80500768-3eae-4e7f-8b73-627566ad5c21)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/c01e9d65-0b89-4343-9df4-fb3f2833ea1d)
-
----
-
-### 23. Nota: `Simplificada`
+### 12. Nota: `Simplificada`
 - **Categoria:** Funcional / Pedagógico / Praticidade
 - **Total de materiais anotados:** 1
 - **Louvores impactados:** 1
@@ -521,20 +285,20 @@
 
 ---
 
-### 24. Nota: `VII`
+### 13. Nota: `VI`
 - **Categoria:** Numeração Romana (Partes / Vozes)
 - **Total de materiais anotados:** 1
 - **Louvores impactados:** 1
 
 #### 🎯 Exemplo em Destaque:
-- **Louvor:** **O dia da vitória**
-- **Material Kind:** `Coro` | **Tipo:** `PDF`
-- **Material ID:** `42b6b8c7-8832-4d8e-9d7c-3f2ebe67d29c`
-- **Praise ID:** `b4d70d09-4121-459c-a887-47725087362a`
-- **Arquivo Original:** `O Dia da Vitória - Vozes.pdf`
-- **Caminho no Acervo:** `GLTM/O dia da vitória/O Dia da Vitória - Vozes.pdf`
-- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/b4d70d09-4121-459c-a887-47725087362a?materialId=42b6b8c7-8832-4d8e-9d7c-3f2ebe67d29c#material-42b6b8c7-8832-4d8e-9d7c-3f2ebe67d29c)
-- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/b4d70d09-4121-459c-a887-47725087362a)
+- **Louvor:** **Tudo o que Precisamos** (#69)
+- **Material Kind:** `Áudio` | **Tipo:** `MP3`
+- **Material ID:** `8a844f6a-c388-4d2e-a35f-5d6e5a2076e8`
+- **Praise ID:** `5d19c789-30f1-490a-abe8-fbd9b4a6ed54`
+- **Arquivo Original:** `Tudo o que precisamos.mp3`
+- **Caminho no Acervo:** `GLTM/Tudo o que precisamos/Tudo o que precisamos.mp3`
+- 🚀 **Acessar no Coldigom:** [Abrir Material no Coldigom Web](https://coldigom-web.pages.dev/praise/5d19c789-30f1-490a-abe8-fbd9b4a6ed54?materialId=8a844f6a-c388-4d2e-a35f-5d6e5a2076e8#material-8a844f6a-c388-4d2e-a35f-5d6e5a2076e8)
+- 🔗 **Endpoint API:** [Consultar Louvor na API D1](https://coldigom-api.jairofilho79.workers.dev/api/praises/5d19c789-30f1-490a-abe8-fbd9b4a6ed54)
 
 ---
 

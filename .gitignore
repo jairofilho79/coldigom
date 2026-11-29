@@ -83,8 +83,32 @@ api/.zshrc
 *.sqlite3
 *.npz
 data/embeddings/
+data/cifras_tratadas/
 data/pericopes-louvores.json
 data/fila_cifras_avulsos.json
 scripts/revisao-duplicatas/data/
 curadoria-pages/data/*.bak
 
+
+# Utils locais (repo privado jairofilho79/utils-coldigom — nunca versionar aqui)
+scripts/orquestrador_*
+scripts/*_rigoroso*.py
+scripts/supervisor_*
+scripts/validar_*
+scripts/validate_chordpro.py
+scripts/publicar_cifras_*
+scripts/pretriagem_*
+scripts/processar_lote_*
+scripts/gerar_relatorio_cifras*.py
+scripts/gerar_listas_arquivos.py
+scripts/gerar_paineis_progresso.py
+scripts/extrair_onda1_*.py
+scripts/extrair_revisao_mismatches.py
+scripts/auditar_cifras_coletanea_rigoroso.py
+scripts/cifras_*_helper.py
+scripts/cifras_coletanea_helper.py
+scripts/cifras_outras_helper.py
+scripts/louvores_status.py
+scripts/docker_conta.sh
+scripts/etapa1_lista2_*
+scripts/__pycache__/

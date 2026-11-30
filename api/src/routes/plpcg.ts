@@ -26,7 +26,10 @@ export function registerPlpcgRoutes(app: App): void {
       }
       return new Response(r.body, {
         status: 200,
-        headers: { ...r.headers, 'Content-Type': 'application/json; charset=utf-8' },
+        headers: {
+          ...r.headers,
+          'Content-Type': 'application/json; charset=utf-8',
+        },
       });
     } catch (error) {
       console.error('Error building PLPCG manifest:', error);
@@ -60,10 +63,17 @@ export function registerPlpcgRoutes(app: App): void {
   app.get('/api/plpcg/resolve/:shortId', async (c) => {
     const shortId = normalizarShortId(c.req.param('shortId'));
     if (!shortId) {
-      return c.json({ error: 'short_id inválido: hex minúsculo, ex. 0453' }, 400);
+      return c.json(
+        { error: 'short_id inválido: hex minúsculo, ex. 0453' },
+        400,
+      );
     }
     try {
-      const r = await resolvePlpcgShortId(c.env.DB, shortId, new URL(c.req.url).origin);
+      const r = await resolvePlpcgShortId(
+        c.env.DB,
+        shortId,
+        new URL(c.req.url).origin,
+      );
       if (!r) {
         return c.json({ error: 'short_id sem material no coldigom' }, 404);
       }
@@ -78,7 +88,8 @@ export function registerPlpcgRoutes(app: App): void {
     }
   });
 
-  // POST /api/plpcg/crosswalk — lote de pdf_id legados → praise, material e URL atuais.
+  // POST /api/plpcg/crosswalk — lote de pdf_id ou short_id PLPCG → praise,
+  // material e URL atuais.
   // Público como o /resolve (o CORS é o middleware de index.ts); POST só porque
   // 500 ids não cabem numa URL. Nada de cache: o normalizador do app pergunta
   // uma vez por id, e a resposta muda com merge/move.
@@ -88,7 +99,15 @@ export function registerPlpcgRoutes(app: App): void {
       return c.json({ error: parsed.error }, 400);
     }
     try {
-      const items = await resolvePlpcgCrosswalk(c.env.DB, parsed.pdfIds, new URL(c.req.url).origin);
+      const request =
+        'pdfIds' in parsed
+          ? { pdfIds: parsed.pdfIds }
+          : { shortIds: parsed.shortIds };
+      const items = await resolvePlpcgCrosswalk(
+        c.env.DB,
+        request,
+        new URL(c.req.url).origin,
+      );
       c.header('Cache-Control', 'no-store');
       return c.json({ items });
     } catch (error) {

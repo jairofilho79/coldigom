@@ -18,6 +18,12 @@ from .page import Line, Page, META_RE
 
 BAR_LIKE = set("|lIijJ[]!1¦ǀ")
 
+# Largura de 1 espaço do leitor em pt do PDF, calibrada no print (390px):
+# indentTotal(pt) / READER_SPACE_PT = nº de espaços depois do token solto
+# que reproduz o vão medido entre o rótulo e a sílaba (ex.: 245 II,
+# G→Por indentTotal 14,0pt → 4 espaços, vão de 23px físicos no print).
+READER_SPACE_PT = 3.15
+
 
 @dataclass
 class ChordMark:
@@ -26,6 +32,8 @@ class ChordMark:
     x: float           # pt, borda esquerda do glifo
     pos: int           # posição de caractere na linha de letra (0..len)
     bar: Optional[int] # índice da barra a que está colado, ou None (solto)
+    syllable_x0: Optional[float] = None  # pt, início da sílaba (só solto no meio/início)
+    prev_end_x1: Optional[float] = None  # pt, fim da palavra anterior ao solto
 
 
 @dataclass
@@ -362,6 +370,18 @@ def build(page: Page, region: HymnRegion, ink: Ink) -> Skeleton:
             chords[loser].bar = None
             chords[loser].pos = _char_pos(l, chords[loser].x, idxmap)
             owner[b] = winner
+        # Geometria do solto para o weave: início da sílaba e fim da palavra
+        # anterior, em pt do PDF (a espera codificada em espaços vem daqui).
+        for c in chords:
+            if c.bar is not None or c.x <= 0:
+                continue
+            if 0 <= c.pos < len(idxmap):
+                c.syllable_x0 = round(l.chars[idxmap[c.pos]].x0, 1)
+            for k in range(min(c.pos, len(idxmap)) - 1, -1, -1):
+                ch = l.chars[idxmap[k]]
+                if not ch.c.isspace():
+                    c.prev_end_x1 = round(ch.x1, 1)
+                    break
         in_repeat = any(min(r.y1, l.y1) - max(r.y0, l.y0) > 0.3 * lh for r in repeats) \
             or (bool(rep_marks) and any(abs(b.yc - l.yc) < 2.5 * lh and b.col == l.col for b in bis_lines))
         ll = LyricLine(idx, text, l.text.rstrip(), bar_pos, chords, round(l.y0, 1), round(l.y1, 1),
@@ -393,12 +413,22 @@ def weave_line(l: LyricLine) -> str:
             right = text[pos:].lstrip()
             if right and not re.search(r"[A-Za-zÀ-ú0-9]", right):
                 left, right = (left + right).rstrip(), ""
+            # Espaços a partir da geometria medida no PDF: antes do token =
+            # espera até a troca (fim da palavra anterior → glifo); depois =
+            # espera até a sílaba (glifo → início da sílaba). Sem medida
+            # (acorde de texto/inline), mantém o mínimo sintático de 1.
+            def _spaces(pt: Optional[float]) -> int:
+                if pt is None:
+                    return 1
+                return max(1, min(12, round(pt / READER_SPACE_PT)))
+            lead_n = _spaces(c.syllable_x0 - c.x) if c.syllable_x0 is not None and c.x > 0 else 1
+            trail_n = _spaces(c.x - c.prev_end_x1) if c.prev_end_x1 is not None and c.x > 0 else 1
             if not left:
-                text = tok + " " + right
+                text = tok + " " * lead_n + right
             elif not right:
                 text = left + " " + tok
             else:
-                text = left + " " + tok + " " + right
+                text = left + " " * trail_n + tok + " " * lead_n + right
     return text
 
 

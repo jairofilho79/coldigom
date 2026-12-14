@@ -269,7 +269,8 @@ def main():
         if cid in est and est[cid].get("status") in ("publicado", "agente", "erro", "divergente"):
             return False
         w = r.get("worst") or {}
-        if (r.get("mismatches") or 99) != 0:
+        mism = r.get("mismatches")
+        if mism is None or mism != 0:
             return False
         if (w.get("indent_pt") or 999) > 32:
             return False
